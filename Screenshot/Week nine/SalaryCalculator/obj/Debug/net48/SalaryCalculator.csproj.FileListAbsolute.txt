@@ -1,0 +1,10 @@
+C:\Users\hp\Music\After Mid\SalaryCalculator\bin\Debug\net48\SalaryCalculator.exe.config
+C:\Users\hp\Music\After Mid\SalaryCalculator\bin\Debug\net48\SalaryCalculator.exe
+C:\Users\hp\Music\After Mid\SalaryCalculator\bin\Debug\net48\SalaryCalculator.pdb
+C:\Users\hp\Music\After Mid\SalaryCalculator\obj\Debug\net48\SalaryCalculator.csproj.AssemblyReference.cache
+C:\Users\hp\Music\After Mid\SalaryCalculator\obj\Debug\net48\SalaryCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Music\After Mid\SalaryCalculator\obj\Debug\net48\SalaryCalculator.AssemblyInfoInputs.cache
+C:\Users\hp\Music\After Mid\SalaryCalculator\obj\Debug\net48\SalaryCalculator.AssemblyInfo.cs
+C:\Users\hp\Music\After Mid\SalaryCalculator\obj\Debug\net48\SalaryCalculator.csproj.CoreCompileInputs.cache
+C:\Users\hp\Music\After Mid\SalaryCalculator\obj\Debug\net48\SalaryCalculator.exe
+C:\Users\hp\Music\After Mid\SalaryCalculator\obj\Debug\net48\SalaryCalculator.pdb
