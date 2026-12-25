@@ -1,0 +1,9 @@
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\bin\Debug\Lab assignment.exe.config
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\bin\Debug\Lab assignment.exe
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\bin\Debug\Lab assignment.pdb
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\obj\Debug\Lab assignment.csproj.AssemblyReference.cache
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\obj\Debug\Lab_assignment.AccountsForm.resources
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\obj\Debug\Lab assignment.csproj.GenerateResource.cache
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\obj\Debug\Lab assignment.csproj.CoreCompileInputs.cache
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\obj\Debug\Lab assignment.exe
+C:\Users\hp\Music\C#\Lab Assignment\Lab assignment\obj\Debug\Lab assignment.pdb
