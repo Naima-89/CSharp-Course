@@ -1,0 +1,11 @@
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\bin\Debug\CrudExample.exe.config
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\bin\Debug\CrudExample.exe
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\bin\Debug\CrudExample.pdb
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\obj\Debug\CrudExample.csproj.AssemblyReference.cache
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\obj\Debug\CrudExample.Form1.resources
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\obj\Debug\CrudExample.Properties.Resources.resources
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\obj\Debug\CrudExample.csproj.GenerateResource.cache
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\obj\Debug\CrudExample.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\obj\Debug\CrudExample.exe
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\obj\Debug\CrudExample.pdb
+C:\Users\HP\OneDrive\Desktop\C#SHARP workspace\EXAMPLE CA246\CrudExample\CrudExample\obj\Debug\CrudExample.exe.config
